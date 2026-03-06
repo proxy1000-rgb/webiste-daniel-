@@ -23,6 +23,8 @@ import {
 } from 'lucide-react';
 import { useState } from 'react';
 
+import DanielBoot from './assets/images/2.png';
+
 export default function App() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
@@ -122,11 +124,11 @@ export default function App() {
 
           <div className="mt-16">
             <h3 className="text-3xl font-bold mb-8">UND SO <span className="text-brand-pink">GEHT´S</span></h3>
-            <div className="relative w-64 h-[450px] mx-auto rounded-[3rem] border-8 border-gray-800 overflow-hidden shadow-2xl shadow-brand-pink/20">
-              <img src="https://picsum.photos/seed/friends/400/800" alt="Phone screen showing two women" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+            <div className="relative w-auto h-auto mx-auto rounded-[3rem] border-8 border-gray-800 overflow-hidden shadow-2xl shadow-brand-pink/20">
+              <img src={DanielBoot} alt="Phone screen showing two women" className="w-full h-full object-cover" referrerPolicy="no-referrer" />
               <div className="absolute bottom-8 left-0 right-0 text-center">
                 <span className="bg-white/90 text-black px-4 py-2 rounded-full font-bold text-sm shadow-lg">
-                  wenn du hier<br/>gelandet bist
+                  wenn du hier gelandet bist
                 </span>
               </div>
             </div>
